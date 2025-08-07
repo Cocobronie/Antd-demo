@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 暗色模式示例（可选） */
+html.dark {
+    color-scheme: dark;
+}
