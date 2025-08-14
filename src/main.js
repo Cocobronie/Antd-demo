@@ -9,9 +9,10 @@ import Antd from 'ant-design-vue';
 import { ConfigProvider, theme } from 'ant-design-vue'
 import { createFromIconfontCN } from '@ant-design/icons-vue'
 import '@/assets/styles/tailwind.css'       // 如用 Tailwind
+import bus from '@/common/bus.js'
 
 const app = createApp(App)
-
+app.config.globalProperties.$bus = bus
 app.use(createPinia())
 app.use(router)
 app.use(Antd)
